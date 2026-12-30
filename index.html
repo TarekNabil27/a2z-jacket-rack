@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f7f3"><meta name="description" content="جرّب عرض جاكت تركي بالإسكارف من A2Z، واختر لونك على الراك التفاعلي."><title>A2Z | الجاكت التركي</title><link rel="stylesheet" href="style.css"><script src="rack.js" defer></script></head>
+<body>
+<header class="top"><a href="#" class="brand" aria-label="A2Z أعلى الصفحة"><img src="logo.webp" alt="A2Z Online Store EG"></a><nav aria-label="أقسام الصفحة"><a href="#details">التفاصيل</a><a href="#film">الفيديو</a></nav><span class="tag">معاينة خاصة</span></header>
+<main>
+<section class="hero showcase" aria-labelledby="title">
+<div class="intro"><span class="kicker" lang="en">A2Z / THE WINTER EDIT</span><h1 id="title">جاكت تركي <br><em>بالإسكارف</em></h1><p>اختار لونك وشوف الجاكت على الراك.</p>
+</div><div class="pick"><p class="color">اللون المعروض: <strong id="selected" aria-live="polite">كحلي</strong></p>
+<div class="swatches" role="group" aria-label="اختار اللون">
+<button data-i="0" aria-pressed="true"><i class="navy"></i>كحلي</button>
+<button data-i="1" aria-pressed="false"><i class="grey"></i>رمادي</button>
+<button data-i="2" aria-pressed="false"><i class="camel"></i>جملي</button>
+</div><button id="view-model" class="view-model" type="button" aria-haspopup="dialog">شوفه على الموديل</button></div>
+
+<div class="stage" id="rack">
+<div class="scene-count"><span id="progress" aria-hidden="true">01 / 03</span></div>
+<div class="rack" role="group" aria-label="راك الجاكت التفاعلي" dir="ltr">
+<div class="rail" aria-hidden="true"></div><div class="floor" aria-hidden="true"></div>
+<svg class="defs" width="0" height="0" aria-hidden="true"><symbol id="hanger" viewBox="0 0 32 44"><path d="M9 15a8 8 0 1 1 16 0c0 6-8 9-8 15v12" fill="none" stroke="#6e6b63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<button class="coat" aria-haspopup="dialog" data-i="0" aria-pressed="true" aria-label="الجاكت الكحلي" style="--x:-29%"><span class="rotate"><svg class="hanger" aria-hidden="true"><use href="#hanger"></use></svg><img src="navy.webp" alt=""></span></button>
+<button class="coat" aria-haspopup="dialog" data-i="1" aria-pressed="false" aria-label="الجاكت الرمادي" style="--x:0%"><span class="rotate"><svg class="hanger" aria-hidden="true"><use href="#hanger"></use></svg><img src="grey.webp" alt=""></span></button>
+<button class="coat" aria-haspopup="dialog" data-i="2" aria-pressed="false" aria-label="الجاكت الجملي" style="--x:29%"><span class="rotate"><svg class="hanger" aria-hidden="true"><use href="#hanger"></use></svg><img src="camel.webp" alt=""></span></button>
+</div>
+<div class="stage-note">المس الجاكت عشان يتحرك، ولمسة تانية عشان تشوفه على الموديل</div></div>
+</section>
+<section class="product-details" id="details" aria-labelledby="detail-title">
+<div class="story">
+<span class="kicker" lang="en">PRODUCT DETAILS</span>
+<h2 id="detail-title">تفاصيل الجاكت</h2>
+<p>جاكت رجالي من الجوخ التركي، بياقة أنيقة وإسكارف قابل للفك والتركيب، تقدر تلبسه بأكتر من طريقة حسب ستايلك. ينفع للخروجات والمناسبات، ويدي اللوك الكاجوال لمسة كلاسيكية في الشتاء.</p>
+<dl>
+<div><dt>الخامة</dt><dd>جوخ تركي</dd></div>
+<div><dt>الإسكارف</dt><dd>قابل للفك والتركيب</dd></div>
+<div><dt>الألوان</dt><dd>كحلي، رمادي، جملي</dd></div>
+</dl>
+</div>
+<fieldset class="sizes">
+<legend>اختار مقاسك</legend>
+<p id="size-help">دليل استرشادي حسب الوزن من المورد.</p>
+<div class="size-options" aria-describedby="size-help">
+<label><input type="radio" name="size" value="M" checked><span><bdi>M</bdi><span>من 55 إلى 65 كجم</span></span></label>
+<label><input type="radio" name="size" value="L"><span><bdi>L</bdi><span>من 66 إلى 73 كجم</span></span></label>
+<label><input type="radio" name="size" value="XL"><span><bdi>XL</bdi><span>من 74 إلى 84 كجم</span></span></label>
+<label><input type="radio" name="size" value="2XL"><span><bdi>2XL</bdi><span>من 85 إلى 94 كجم</span></span></label>
+<label><input type="radio" name="size" value="3XL"><span><bdi>3XL</bdi><span>من 95 إلى 110 كجم</span></span></label>
+</div>
+</fieldset>
+</section>
+<section class="film" id="film" aria-labelledby="film-title"><div><span class="kicker" lang="en">THE PRODUCT VIDEO</span><h2 id="film-title">شوف الجاكت <br>في الفيديو</h2><p>الفيديو الأصلي للمنتج من A2Z.</p></div><video controls playsinline preload="metadata" poster="video.jpg" aria-label="فيديو الجاكت التركي بالإسكارف"><source src="jacket.mp4" type="video/mp4">متصفحك لا يدعم تشغيل الفيديو.</video></section>
+<dialog id="model-view" aria-labelledby="model-title">
+<div class="model-top"><h2 id="model-title">الجاكت على الموديل</h2><form method="dialog"><button type="submit" autofocus aria-label="اقفل صورة الموديل">×</button></form></div>
+<img id="model-photo" alt="" width="720" height="1280">
+<p>لقطة من فيديو المنتج</p>
+</dialog>
+</main><footer><img src="logo.webp" alt="A2Z"><span>معاينة للعرض فقط</span></footer>
+</body>
+</html>
